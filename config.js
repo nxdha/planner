@@ -3,6 +3,6 @@
 // NEVER paste the secret or service_role key here.
 // Leave them empty to run without sync (data stays on one device).
 window.PLANNER_CONFIG = {
-  supabaseUrl: "",
-  supabaseKey: "", // publishable (or "anon") key
+  supabaseUrl: "https://jzyuuwrpampkdrtiqmsc.supabase.co",
+  supabaseKey: "sb_publishable_EqqBBZ77AW5EQIr-XhUaqw_qMQ-FDjz", // publishable (or "anon") key
 };
